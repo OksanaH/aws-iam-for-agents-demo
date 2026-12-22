@@ -1,0 +1,28 @@
+# Node / CDK
+node_modules/
+cdk.out/
+dist/
+*.js
+*.d.ts
+!jest.config.js
+*.tsbuildinfo
+npm-debug.log*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and local config
+.env
+.env.*
+
+# Local screenshots (may show the AWS account ID). Remove these lines to commit them.
+*.png
+*.jpg
+*.JPG
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
